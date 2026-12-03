@@ -2,7 +2,7 @@
   "data_local_contexto": "2026-11-27",
   "dataset_sha256_inalterado": "f2529c8660ff8df47664a2b850a6be7cfbcb5dcc44261dc781249fe5bf7530de",
   "relatorio_word": {
-    "arquivo": "relatorios/Relatorio_A3_Saneamento_Inteligente.docx",
+    "arquivo": "relatorios/versoes_anteriores/Relatorio_A3_2026-11-27.docx",
     "sha256": "561ce0f299296745815b241bb493cf48733c1c6a11b1b73f0f06092daf35f74e",
     "paginas": 30,
     "tabelas_editaveis": 17,
@@ -22,7 +22,7 @@
     }
   },
   "powerpoint": {
-    "arquivo": "apresentacao/Slides_A3_Saneamento_Inteligente.pptx",
+    "arquivo": "apresentacao/versoes_anteriores/Slides_A3_2026-11-22.pptx",
     "sha256": "b0f80a2bde051cc2c52a56b67a23ed30ddb070d21bc05eec95b69e1b7e40a392",
     "slides": 10,
     "graficos_nativos": 5,
@@ -35,7 +35,7 @@
     "precisao_dos_graficos": "despesas com2 casas; correlações com3 casas; estoques inteiros; dados completos preservados nas análises",
     "ilustracao": "conceitual, gerada por IA, incorporada ao PPTX; não é registro de instalação real"
   },
-  "limites": "Matrícula de Pedro a conferir; vídeo real, link YouTube e submissão permanecem pendentes. Roteiro e guia ficam no pacote privado.",
+  "limites": "Registro histórico da revisão dos formatos editáveis de novembro de 2026.",
   "historico_relatorio_word": [
     {
       "data_local_contexto": "2026-11-22",
@@ -101,5 +101,6 @@
     "paginas": 30
   },
   "revisao_documental": "evidencias/revisao_template_20261124.json",
-  "identificacao_equipe": "evidencias/identificacao_equipe_20261124.json"
+  "identificacao_equipe": "evidencias/identificacao_equipe_20261124.json",
+  "classificacao": "Revisão das edições de trabalho anteriores à entrega final de 02/12/2026."
 }

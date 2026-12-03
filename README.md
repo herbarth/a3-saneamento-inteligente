@@ -9,11 +9,13 @@ O estudo analisa despesas de manejo de resíduos sólidos urbanos, recuperação
 
 ## Entregas
 
-- **Relatório acadêmico** · [PDF](relatorios/Relatorio_A3_Saneamento_Inteligente.pdf) · [Word](relatorios/Relatorio_A3_Saneamento_Inteligente.docx)
-- [**Apresentação**](apresentacao/Slides_A3_Saneamento_Inteligente.pptx)
-- [**Painel interativo**](https://a3-saneamento-inteligente-brasil.streamlit.app/)
-- [**Planilha de análise**](planilhas/Planilha_A3_Saneamento_Inteligente.xlsx)
-- **Vídeo de apresentação** · publicação pendente
+- [Relatório final em PDF](relatorios/Relatorio_A3_Saneamento_Inteligente.pdf)
+- [Apresentação do projeto em PDF](apresentacao/Slides_A3_Saneamento_Inteligente.pdf)
+- [Dashboard interativo](https://a3-saneamento-inteligente-brasil.streamlit.app/)
+- [Vídeo de apresentação no YouTube](https://youtu.be/yIaW4tQfQ2E) · 4min56s
+- [Planilha de análise](planilhas/Planilha_A3_Saneamento_Inteligente.xlsx)
+
+[Conferência do edital e da checklist](docs/REQUISITOS_VERIFICADOS.md)
 
 ## Resultados de 2024
 

@@ -1,15 +1,7 @@
-# Apresentação do relatório
+# Estrutura do relatório acadêmico
 
-## Estrutura definida pelo professor
+O [relatório final](../relatorios/Relatorio_A3_Saneamento_Inteligente.pdf) segue a organização do modelo da disciplina. A capa identifica o trabalho, o semestre e os cinco integrantes. A apresentação, as fontes, o ETL, a EDA, o diagnóstico, as recomendações, o dashboard, o vídeo e as conclusões seguem a numeração do modelo.
 
-O **Template_Relatório Final** fornecido em 24/11/2026 é a referência de estrutura e conteúdo: dez seções principais, com identificação inicial, fontes, ETL, EDA, diagnóstico, decisão sobre predição opcional, prescrições, dashboard, storytelling e conclusões. O edital Word e a checklist continuam definindo as entregas. A sugestão de roteiro orienta a comunicação e não torna seus tempos exemplificativos obrigatórios.
+A seção 3 inclui o diagrama de integração e o dicionário de 56 colunas. A seção 4 registra os quartis e o desvio padrão. A seção 7 detalha responsáveis propostos, indicadores e prioridades. A análise preditiva é opcional e foi dispensada.
 
-O relatório torna visíveis o diagrama do ETL, o dicionário interno das 56 variáveis, quartis e desvio padrão na estatística descritiva, e a matriz de priorização das recomendações. Responsáveis e benefícios das prescrições são propostos para avaliação; não constituem compromissos de uma prefeitura nem ganhos já medidos.
-
-## Formato do professor
-
-A edição de 27/11/2026 foi preenchida no próprio DOCX fornecido pelo professor. Mantém a folha A4 com margens de 1,27 cm, estilos e títulos do documento, a capa com a tabela de integrantes e as dez seções. O dicionário completo está na seção 3.7. A tabela de estatísticas segue a estrutura original, com os quartis complementares na mesma seção conforme o edital.
-
-## Identificação e itens pendentes
-
-Curso e professor foram inseridos conforme informados. O semestre é 2026.2. O usuário informou os nomes e as matrículas dos cinco integrantes; a quantidade atende à composição de 3 a 5 alunos. A matrícula de Pedro permanece exatamente como enviada, com conferência pendente; não houve validação em sistema acadêmico. O capítulo de storytelling mantém o vídeo, sua URL e duração real como pendentes até gravação, publicação e conferência. A predição opcional permanece dispensada.
+A seção 9 contém a narrativa do trabalho, o link do [vídeo](https://youtu.be/yIaW4tQfQ2E) e a duração de 4min56s. A edição publicada tem 30 páginas e marcadores de navegação.

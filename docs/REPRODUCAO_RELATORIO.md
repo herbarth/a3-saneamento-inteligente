@@ -1,9 +1,7 @@
-# Reprodução do relatório
+# Edições do relatório e reprodução
 
-A edição final de 27/11/2026 foi preenchida no próprio `Template_Relatório Final (1).docx`. O Word em `relatorios/` é a versão editável oficial. O PDF correspondente foi exportado do Word. Para atualizar a identificação ou incluir o vídeo, edite esse DOCX, atualize `docs/identificacao_academica.json` e `docs/publicacao.json` conforme o caso e exporte um novo PDF do mesmo documento.
+O [relatório final em PDF](../relatorios/Relatorio_A3_Saneamento_Inteligente.pdf) e a [apresentação em PDF](../apresentacao/Slides_A3_Saneamento_Inteligente.pdf) são as edições da entrega de 02/12/2026. As edições de trabalho [em Word](../relatorios/versoes_anteriores/Relatorio_A3_2026-11-27.docx) e [em PowerPoint](../apresentacao/versoes_anteriores/Slides_A3_2026-11-22.pptx) registram versões anteriores do projeto.
 
-Os scripts `scripts/gerar_relatorio.py` e `scripts/gerar_relatorio_word.py` reproduzem o conteúdo estruturado da edição anterior. Eles usam outro projeto gráfico. Para consultar essa reprodução, direcione a saída para uma pasta separada com `A3_REPORT_OUTPUT_PATH` ou `A3_WORD_OUTPUT_PATH` e preserve os arquivos oficiais em `relatorios/`.
+Os scripts [gerar_relatorio.py](../scripts/gerar_relatorio.py) e [gerar_relatorio_word.py](../scripts/gerar_relatorio_word.py) permitem reproduzir o conteúdo gerado durante o desenvolvimento das análises. Use `A3_REPORT_OUTPUT_PATH` ou `A3_WORD_OUTPUT_PATH` para direcionar esses arquivos a uma pasta de trabalho.
 
-Os nomes e as matrículas dos cinco integrantes foram informados pelo usuário e são mantidos em `docs/identificacao_academica.json`. A matrícula de Pedro deve ser conferida antes da entrega; até lá, permanece exatamente como enviada. Alterações posteriores devem ser registradas nesse arquivo antes da nova geração. O link e a duração real do vídeo permanecem pendentes e devem ser conferidos depois da gravação. O roteiro de fala e o guia do grupo são distribuídos separadamente, fora do repositório público.
-
-Os anexos integrais do professor ficam apenas no pacote técnico local, em `evidencias/anexos_professor/`. As versões de referência são identificadas por título e hash nas evidências públicas da revisão. Os cálculos e a base preservam os registros de validação anteriores; a revisão documental não representa nova extração dos microdados RAIS.
+Os parâmetros de publicação e a identificação das edições estão em [publicacao.json](publicacao.json). O hash da base de dados e o da edição final estão no [manifesto do relatório](../relatorios/manifesto_relatorio.json).

@@ -325,4 +325,4 @@ st.download_button(
     file_name="saneamento_2024_recorte.csv", mime="text/csv",
     help="Inclui todos os municípios selecionados, suas ausências e os indicadores de validação.",
 )
-st.caption("Projeto A3 • UNIFACS • Dados de 2024 • Versão em desenvolvimento, com limitações de cobertura explicitadas.")
+st.caption("Projeto A3 • UNIFACS • Dados de 2024 • Cobertura e limitações descritas na aba Qualidade e fontes.")

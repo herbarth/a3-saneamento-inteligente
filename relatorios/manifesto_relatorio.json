@@ -1,7 +1,21 @@
 {
-  "gerado_em_utc": "2026-11-27T23:35:03.161223+00:00",
   "arquivo": "relatorios/Relatorio_A3_Saneamento_Inteligente.pdf",
-  "sha256_pdf": "4e62d856d0e9e2b0bc236fce9a7b82ca502d44c9dbc316154e257e25968d6c3e",
+  "data_revisao_documental": "2026-12-02",
+  "sha256_pdf": "640b7bbbf9c66e9c0f104304853beb66c0304154a3dbe9596ba9a1ba9dfed584",
+  "paginas": 30,
+  "secoes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10
+  ],
+  "predicao": "etapa opcional dispensada",
+  "dataset": "data/processed/saneamento_municipios_2024_parcial.csv",
   "sha256_dataset": "f2529c8660ff8df47664a2b850a6be7cfbcb5dcc44261dc781249fe5bf7530de",
   "dataset_linhas": 5570,
   "dataset_colunas": 56,
@@ -10,28 +24,7 @@
     "IBGE",
     "RAIS"
   ],
-  "secoes_template": 10,
-  "figuras": 8,
-  "tabelas": 17,
-  "dicionario_variaveis": 56,
-  "predicao": "opcional não executada",
-  "video_url": null,
-  "video_duracao_real": null,
-  "video_meta_planejada": "6min20s",
-  "identificacao": "cinco integrantes informados pelo usuário; matrícula de Pedro a conferir",
-  "fontes_temporais": [
-    "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa/resultados-sinisa/resultados-sinisa-2025",
-    "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa/resultados-sinisa/resultados-sinisa",
-    "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa/sinisa-1/portaria-sinisa"
-  ],
-  "modelo_referencia": "Template_Relatório Final (1).docx preenchido no próprio arquivo",
-  "data_revisao_documental": "2026-11-27",
-  "arquivo_word": "relatorios/Relatorio_A3_Saneamento_Inteligente.docx",
-  "sha256_docx": "561ce0f299296745815b241bb493cf48733c1c6a11b1b73f0f06092daf35f74e",
-  "paginas": 30,
-  "exportacao_final": "Microsoft Word 16. Páginas conferidas visualmente.",
-  "reproducao": "A edição final preenche o DOCX do professor. Os geradores anteriores reproduzem o conteúdo analítico em um formato anterior.",
-  "evidencia_identificacao": "evidencias/identificacao_equipe_20261124.json",
-  "template_sha256": "3e7ac89c2f37d927817d21327b685a9704784f1e4e164c2e5ab88e71bce75ebc",
-  "formatacao": "Arquivo preenchido no DOCX do professor. A4, margens de 1,27 cm, estilos e estrutura do modelo, capa com tabela da equipe, sem sumário adicional."
+  "dashboard_url": "https://a3-saneamento-inteligente-brasil.streamlit.app/",
+  "video_url": "https://youtu.be/yIaW4tQfQ2E",
+  "video_duracao_real": "4min56s"
 }
