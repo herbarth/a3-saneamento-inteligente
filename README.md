@@ -19,10 +19,10 @@ O estudo analisa despesas de manejo de resíduos sólidos urbanos, recuperação
 
 ## Resultados de 2024
 
-- **Cobertura da base.** Foram integrados 5.570 municípios e 56 variáveis. Ao todo, 4.854 municípios responderam ao SINISA. Dois registros sinalizados ficaram fora do recorte principal de despesas e recuperação.
+- **Cobertura da base.** A base integra 5.570 municípios em 56 colunas. Ao todo, 4.854 municípios responderam ao SINISA. Dois registros sinalizados ficaram fora do recorte principal de despesas e recuperação.
 - **Despesas de manejo.** No recorte de 4.852 municípios, a mediana é R$ 69,17 por residente ao ano e R$ 262,05 por tonelada coletada. Valores extremos influenciam as médias.
-- **Recuperação de resíduos.** A mediana municipal é 0%. A razão entre a soma da massa recuperada e a soma da massa coletada é 2,16% no recorte com ambas as medidas.
-- **Emprego formal.** A RAIS registra 265.143 vínculos ativos no setor de resíduos nos municípios da base, dos quais 42.943 na recuperação de materiais. As contagens são de vínculos nos estabelecimentos e a cobertura do trabalho informal é limitada.
+- **Recuperação de resíduos.** A mediana da taxa municipal é 0% no recorte analítico. Entre os municípios com as duas massas informadas, a razão entre a massa total recuperada e a massa total coletada é 2,16%.
+- **Emprego formal.** A RAIS registra 265.143 vínculos ativos no setor de resíduos nos municípios da base, dos quais 42.943 na recuperação de materiais. A RAIS conta vínculos ativos nos estabelecimentos. O trabalho informal fica fora desse recorte.
 
 O estudo compara municípios em um único ano. As associações observadas orientam investigações e pilotos de gestão. Estimar efeitos de políticas públicas exigiria dados adicionais e um desenho de avaliação.
 
